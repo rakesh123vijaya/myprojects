@@ -1,0 +1,209 @@
+# 📊 End-to-End Retail Sales Data Analytics Project
+
+## 📌 Project Overview
+
+This project focuses on analyzing retail sales data using an end-to-end data analytics workflow involving Microsoft Excel, Python, MySQL, and Power BI.
+
+The main objective is to inspect and validate raw data, clean and preprocess the dataset, perform SQL-based business analysis, and develop an interactive Power BI dashboard to generate meaningful business insights.
+
+Each tool is used for a specific stage of the data analytics process, from raw data inspection to business intelligence and visualization.
+
+## 🎯 Project Objectives
+
+- Inspect and validate raw retail sales data.
+- Identify data quality issues and inconsistencies.
+- Clean and preprocess the dataset using Python.
+- Perform business analysis using MySQL queries.
+- Answer important business questions using SQL.
+- Develop an interactive dashboard using Power BI.
+- Analyze sales, profit, products, categories, and geographical performance.
+- Convert business requirements into actionable insights.
+
+## 🛠️ Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| Microsoft Excel | Data inspection and validation |
+| Python | Data cleaning and preprocessing |
+| MySQL | SQL queries and business analysis |
+| Microsoft Power BI | Interactive dashboard and visualization |
+
+## 🔄 Project Workflow
+
+### 1. Data Inspection and Validation – Excel
+
+The first stage involved inspecting the raw dataset using Microsoft Excel.
+
+Activities performed:
+- Inspected dataset structure and columns.
+- Checked duplicate values.
+- Validated data entries.
+- Identified missing and inconsistent values.
+- Reviewed data formats and data quality.
+- Performed initial data validation.
+
+**Objective:** Understand the dataset and identify potential data quality issues before cleaning.
+
+### 2. Data Cleaning and Preprocessing – Python
+
+Python was used to clean and prepare the dataset for further analysis.
+
+Activities performed:
+- Handled missing values.
+- Identified and handled duplicate records.
+- Checked and corrected inconsistent data.
+- Standardized data formats.
+- Inspected column data types.
+- Prepared the cleaned dataset for SQL analysis.
+
+**Objective:** Improve data quality and prepare reliable data for business analysis.
+
+### 3. Business Analysis – MySQL
+
+After cleaning the dataset, MySQL was used to perform SQL-based analysis and answer business-related questions.
+
+Activities performed:
+- Imported cleaned data into MySQL.
+- Explored data using SQL queries.
+- Used filtering and sorting operations.
+- Applied aggregate functions.
+- Performed GROUP BY and HAVING operations.
+- Used joins and subqueries where required.
+- Generated business insights from query results.
+
+**Objective:** Answer business questions using SQL and identify important sales and profitability trends.
+
+### 4. Dashboard Development – Power BI
+
+Power BI was used to transform business questions and SQL analysis into an interactive dashboard.
+
+Activities performed:
+- Connected and prepared the data.
+- Created DAX measures for KPIs.
+- Designed an interactive dashboard.
+- Added slicers for dynamic filtering.
+- Created charts for sales and profit analysis.
+- Developed product, category, and country-level analysis.
+- Designed a detailed sales summary table.
+
+**Objective:** Present analytical findings through interactive visualizations and make business insights easier to understand.
+
+## 📊 Dashboard Overview
+
+The Retail Sales Dashboard provides an overview of sales performance and business profitability.
+
+### Key Performance Indicators (KPIs)
+
+| KPI | Value |
+|---|---:|
+| Total Sales | 24.98M |
+| Total Profit | 7.14M |
+| Total Orders | 5K |
+| Units Sold | 22K |
+| Profit Margin | 28.60 |
+
+### Dashboard Visualizations
+
+**1. Sales and Profit Trend Analysis**
+- Analyzes sales and profit trends over time.
+- Displays monthly, quarterly, and yearly performance.
+
+**2. Category-Wise Sales Analysis**
+- Compares sales across product categories.
+- Identifies high-performing categories.
+
+**3. Product-Wise Sales Analysis**
+- Compares total sales across individual products.
+- Identifies top-performing products.
+
+**4. Country-Wise Sales Analysis**
+- Analyzes sales performance across countries.
+- Compares geographical sales distribution.
+
+**5. Detailed Sales Summary**
+Includes:
+- Product Name
+- Product Category
+- Total Sales
+- Total Profit
+- Profit Margin
+
+## 🎛️ Interactive Dashboard Features
+
+The dashboard includes interactive slicers:
+
+- Year
+- Product Name
+- Country
+- Category
+
+Users can select different filters to explore sales performance from multiple perspectives.
+
+## 💡 Key Business Insights
+
+Based on the dashboard:
+
+- Total sales reached approximately 24.98M.
+- Total profit reached approximately 7.14M.
+- The displayed profit margin is 28.60.
+- Home & Living is the leading product category by sales.
+- Product-level analysis helps identify top-performing products.
+- Country-level analysis provides insights into geographical sales distribution.
+- Time-based analysis helps understand changes in sales and profitability.
+
+## 📁 Project Structure
+
+```text
+Retail-Sales-Data-Analytics/
+│
+├── README.md
+│
+├── Dataset/
+│   ├── Raw_Retail_Sales_Data.xlsx
+│   └── Cleaned_Retail_Sales_Data.csv
+│
+├── Excel/
+│   └── Data_Inspection_Validation.xlsx
+│
+├── Python/
+│   └── Data_Cleaning.ipynb
+│
+├── MySQL/
+│   └── Business_Analysis_Queries.sql
+│
+├── PowerBI/
+│   └── Retail_Sales_Dashboard.pbix
+│
+└── Images/
+    └── dashboard_screenshot.png
+```
+
+*Note: Adjust the folder and file names according to the actual files uploaded to GitHub.*
+
+## 🚀 Skills Demonstrated
+
+- Data Inspection and Validation
+- Data Cleaning and Preprocessing
+- Python Data Analysis
+- SQL Query Writing
+- Business Question Analysis
+- KPI Development
+- DAX Calculations
+- Data Visualization
+- Dashboard Development
+- Business Intelligence
+- Analytical Thinking
+
+## 🏁 Conclusion
+
+This end-to-end retail sales analytics project demonstrates the complete data analytics workflow, starting from raw data inspection and validation to data cleaning, SQL-based business analysis, and interactive dashboard development.
+
+By combining Excel, Python, MySQL, and Power BI, the project demonstrates how raw business data can be transformed into meaningful insights that support data-driven decision-making.
+
+**Project Type:** End-to-End Data Analytics Project
+
+**Domain:** Retail Sales Analytics
+
+**Tools Used:** Excel | Python | MySQL | Power BI
+
+**Author:** Rakesh Gopireddy
